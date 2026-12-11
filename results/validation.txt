@@ -1,0 +1,4 @@
+20 km: no pre-fault trip; reset passed; exclusive/nested zones passed; R/X and independent delays passed.
+45 km: no pre-fault trip; reset passed; exclusive/nested zones passed; R/X and independent delays passed.
+60 km: no pre-fault trip; reset passed; exclusive/nested zones passed; R/X and independent delays passed.
+60 km refinement: relay sample 0.0005 s, max solver step 0.001 s; III trip=2.7005000 s.
