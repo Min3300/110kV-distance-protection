@@ -1,0 +1,24 @@
+# MATLAB caches and local workspace
+slprj/
+*_grt_rtw/
+*.slxc
+*.asv
+*.autosave
+*.slx.autosave
+*.mex*
+matlab.mat
+
+# Local diagnostics, reports and archives
+*.log
+results/*log*.txt
+results/file_manifest.csv
+*.docx
+*.zip
+
+# Editors and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Simulation data and figures are intentionally versioned.
